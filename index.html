@@ -1,0 +1,278 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Il valore delle scelte</title>
+<meta name="claude:search" content="Presentazione di Educazione civica su strumenti finanziari e cultura economica di base. Quindici slide a tema chiaro, con oggetti 3D che si compongono a ogni passaggio.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4f7fc;--ink:#13294b;--mut:#5a6b88;--blu:#2456e6;--line:#d8e0ef;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden}
+body{background:radial-gradient(circle at 75% 45%,#fff 0,#f4f7fc 55%,#e9effa);color:var(--ink);font:400 clamp(15px,1.35vw,21px)/1.45 'Instrument Sans',system-ui,sans-serif}
+body:before{content:"";position:fixed;inset:0;background:repeating-radial-gradient(circle at 75% 48%,transparent 0 17px,#2456e60b 18px 19px);-webkit-mask:radial-gradient(circle at 75% 48%,#000,transparent 48%)}
+#gl{position:fixed;inset:0;width:100%;height:100%}
+.slide{position:fixed;inset:0 0 60px;display:flex;align-items:center;padding:4vh 6vw;opacity:0;visibility:hidden;transform:perspective(1200px) translateX(-50px) rotateY(14deg);transition:.7s cubic-bezier(.2,.7,.2,1)}
+.slide.on{opacity:1;visibility:visible;transform:none}
+.c{width:min(46vw,700px);max-height:100%;overflow:auto}
+h1,h2,.big{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.02;letter-spacing:-.02em}
+h1{font-size:clamp(40px,6vw,96px);font-weight:800;margin-bottom:.3em}h2{font-size:clamp(30px,3.8vw,60px);font-weight:800;margin-bottom:.5em}
+.big{font-size:clamp(42px,5.4vw,88px);font-weight:800;color:var(--blu);margin:.15em 0}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.row b,.box,.idx a{background:#ffffffd9;border:1px solid var(--line);border-radius:14px;padding:10px 16px;box-shadow:0 10px 24px -18px #13294b}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.grid b{display:block;font-size:1.25em;color:var(--blu)}
+.bar{margin:14px 0}.bar i{display:block;height:20px;border-radius:0 10px 10px 0;background:linear-gradient(90deg,#2456e6,#12a594);width:var(--w);transform-origin:left;transform:scaleX(0);transition:1s .5s}.on .bar i{transform:none}
+.idx{display:grid;gap:10px}.idx a{color:var(--ink);text-decoration:none;font-weight:600;cursor:pointer}.idx a:hover,.idx a:focus{border-color:var(--blu);transform:translateX(8px)}
+.todo{border:2px dashed #d99a2b;background:#fff8e8;border-radius:14px;padding:14px 18px;margin-top:18px}
+.msg{background:#e4f7dc;border-radius:18px 18px 18px 4px;padding:14px 18px;font-weight:600}
+.src{font-size:.68em;color:var(--mut);margin-top:18px}
+nav{position:fixed;left:0;right:0;bottom:env(safe-area-inset-bottom,0);height:60px;display:flex;align-items:center;gap:8px;padding:0 4vw}
+button{font:600 15px 'Instrument Sans',sans-serif;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:99px;padding:8px 16px;cursor:pointer}
+#pg{flex:1;height:5px;background:var(--line);border-radius:9px;overflow:hidden}#pg i{display:block;height:100%;background:var(--blu);transition:.6s}
+#note{position:fixed;left:4vw;right:4vw;bottom:70px;background:var(--ink);color:#fff;border-radius:16px;padding:16px 20px;display:none}#note.on{display:block}
+.cap{position:fixed;right:3vw;bottom:64px;font-size:11px;color:var(--mut)}.pr{display:none}
+@media(max-aspect-ratio:1/1){.slide{align-items:flex-end;padding:0 20px 24px}.c{width:100%;max-height:60%}.cap{top:8px;bottom:auto}}
+@page{size:1280px 720px;margin:0}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact;transition:none!important}:root{padding:0}html,body{height:auto;overflow:visible;font-size:19px}#gl,nav,#note,.cap,body:before{display:none}.slide{position:relative;inset:auto;width:1280px;height:720px;break-after:page;opacity:1;visibility:visible;transform:none;padding:40px 70px}.c{width:640px}.bar i{transform:none}.pr{display:block;position:absolute;right:60px;width:420px}.pr+small{position:absolute;right:60px;bottom:40px;display:block;font-size:11px}}
+.slide>small{display:none}@media print{.slide>small{display:block}}
+body{--acc:#2456e6;--acc2:#12a594}
+.au i{position:fixed;width:44vmax;height:44vmax;border-radius:50%;background:var(--acc);filter:blur(90px);opacity:.17;top:-18vmax;right:-8vmax;transition:background 1.2s;animation:drift 14s ease-in-out infinite alternate}.au i+i{background:var(--acc2);top:auto;bottom:-22vmax;right:30vw;animation-delay:-6s}.au i+i+i{right:auto;left:-28vmax;bottom:10vh;animation-delay:-11s}
+@keyframes drift{to{transform:translate(-12vw,14vh) scale(1.3)}}
+.wipe{position:fixed;top:-20%;bottom:-20%;left:0;width:34vw;background:linear-gradient(90deg,transparent,var(--acc2),transparent);opacity:0;pointer-events:none;transform:skewX(-18deg)}.wipe.go{animation:wp 1s ease-in-out}@keyframes wp{from{opacity:.3;translate:-50vw}to{opacity:0;translate:130vw}}
+.slide{filter:blur(10px)}.slide.on{filter:none}.c{transition:transform .25s}
+.row b,.box,.idx a{border:2px solid transparent;background:linear-gradient(#fffffff0,#ffffffc8) padding-box,linear-gradient(135deg,var(--acc),var(--acc2)) border-box;transition:translate .3s}.row b:hover,.box:hover{translate:0 -6px}
+h2:after{content:"";display:block;width:110px;height:7px;border-radius:7px;margin-top:.3em;background:linear-gradient(90deg,var(--acc),var(--acc2))}.slide.on h2:after{animation:gr 1s .4s both}@keyframes gr{from{width:0}}
+.w{display:inline-block;white-space:nowrap}.w>span{display:inline-block}.slide.on .w>span{animation:flip .8s both;animation-delay:calc(var(--i)*28ms + .15s)}.slide.on .msg .w>span{animation:ty .05s both;animation-delay:calc(var(--i)*28ms + .9s)}
+@keyframes flip{from{opacity:0;transform:perspective(500px) rotateX(-95deg) translateY(.5em);color:var(--acc)}60%{color:var(--acc)}}@keyframes ty{from{opacity:0}}
+.slide.on .c>:not(h1,h2){animation:in .8s both;animation-delay:calc(var(--k)*.11s + .3s)}@keyframes in{from{opacity:0;transform:perspective(800px) translateY(36px) rotateX(-30deg);filter:blur(6px)}}
+.msg{position:relative;box-shadow:0 18px 36px -22px #13294b}.msg:after{content:"!";position:absolute;top:-14px;right:-10px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#d9483b;color:#fff;animation:pulse 1.4s infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 #d9483b99}100%{box-shadow:0 0 0 18px #d9483b00}}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;position:relative;padding-top:28px;margin:20px 0;font-size:.82em}.tl:before{content:"";position:absolute;left:0;right:0;top:7px;height:4px;background:linear-gradient(90deg,var(--acc),var(--acc2));transform:scaleX(0);transform-origin:left;transition:1.5s .7s}.on .tl:before{transform:none}.tl span:before{content:"";position:absolute;top:0;width:10px;height:10px;border-radius:50%;background:#fff;border:4px solid var(--acc)}.tl b{display:block;color:var(--acc)}
+.flow{display:flex;gap:8px;margin:16px 0}.flow span{flex:1;padding:12px;border-radius:14px;color:#fff;font-weight:600;font-size:.85em;background:linear-gradient(135deg,var(--acc),#13294b)}.slide.on .flow span{animation:pop .7s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--i)*.25s + .9s)}@keyframes pop{from{opacity:0;transform:scale(.3) rotate(-8deg)}}
+.ppl{display:flex;gap:2%;margin:16px 0}.ppl svg{width:8%;fill:currentColor;color:#c6d2e8}.slide.on .ppl svg:nth-child(-n+8){animation:lit .5s forwards;animation-delay:calc(var(--i)*.15s + 1s)}@keyframes lit{50%{transform:translateY(-12px)}to{color:var(--acc)}}
+@media print{*{animation:none!important;filter:none!important}.au,.wipe{display:none}.c{transform:none!important}.tl:before{transform:none}.ppl svg:nth-child(-n+8){color:#0f8f6b}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.ppl svg:nth-child(-n+8){color:var(--acc)}}
+
+body{background:var(--bgc,#eef4ff)!important;transition:background-color .9s}body:before{display:none}.au{opacity:.6}
+.stage{position:fixed;left:73%;top:48%;width:min(78vh,46vw);aspect-ratio:1;translate:-50% -50%;background:linear-gradient(145deg,#fff,#ffffff30);box-shadow:0 50px 90px -40px var(--acc);transition:left 1s cubic-bezier(.7,0,.2,1),border-radius 1.1s,rotate 1.1s}
+.flip .stage{left:27%}.slide.r{justify-content:flex-end}
+@media(max-aspect-ratio:1/1){.stage,.flip .stage{left:50%;top:27%;width:76vw}}
+.say{margin:12px 0 0;padding:10px 16px;border-left:5px solid var(--acc);border-radius:0 14px 14px 0;background:#ffffffd9;font-size:.94em}.nosay .say{display:none}
+@media(max-height:800px){h1{font-size:clamp(36px,5vw,70px)}h2{font-size:clamp(26px,3.2vw,46px);margin-bottom:.3em}.big{font-size:clamp(32px,4vw,60px)}.c{font-size:.9em}.row,.grid,.flow,.ppl,.tl,.bar{margin:9px 0}.ppl svg{width:6%}}
+@media print{.stage{display:none}.slide.r .pr{left:60px;right:auto}}
+
+/* ===== FLASHCARD ===== */
+#fb{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:0;text-shadow:0 1px 2px #0003;animation:fbp 2.4s infinite}@keyframes fbp{0%{box-shadow:0 0 0 0 #2456e688}100%{box-shadow:0 0 0 14px #2456e600}}
+.fcgo{font:600 1em 'Instrument Sans',sans-serif;color:#fff;border:0;border-radius:14px;padding:11px 18px;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 14px 28px -14px var(--acc);cursor:pointer;transition:translate .3s}.fcgo:hover{translate:0 -4px}
+#fc{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;background:#f4f7fce6;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);overflow:hidden;--acc:#2456e6;--acc2:#12a594}
+#fc.on{display:flex;animation:fcfade .5s both}@keyframes fcfade{from{opacity:0}}
+#fc>i{position:absolute;width:42vmax;height:42vmax;border-radius:50%;background:var(--acc);filter:blur(90px);opacity:.2;top:-16vmax;right:-8vmax;transition:background 1s;animation:drift 14s ease-in-out infinite alternate}#fc>i+i{background:var(--acc2);top:auto;right:auto;left:-12vmax;bottom:-18vmax;animation-delay:-7s}
+.fci{position:relative;width:min(100%,780px);height:100%;max-height:900px;display:flex;flex-direction:column;align-items:center;gap:clamp(8px,1.6vh,16px);padding:max(14px,env(safe-area-inset-top,0)) 16px max(14px,env(safe-area-inset-bottom,0))}
+.fch{width:100%;display:flex;align-items:center;gap:12px}.fch h2{margin:0;font-size:clamp(26px,3.4vw,44px)}.fch h2:after{height:5px;width:80px}#fcn{margin-left:auto;font-weight:600;color:var(--mut)}
+#fc button{font:600 15px 'Instrument Sans',sans-serif;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:99px;padding:9px 16px;cursor:pointer;transition:translate .25s,box-shadow .25s,background .25s}#fc button:hover:not(:disabled){translate:0 -3px;box-shadow:0 10px 18px -12px var(--ink)}#fc button:disabled{opacity:.4;cursor:default}#fc button:focus-visible,#fcard:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+#fcx{width:42px;height:42px;padding:0!important;display:grid;place-items:center}
+.fcchips{display:flex;flex-wrap:wrap;gap:8px;width:100%}.fcchips button{padding:7px 14px!important;font-size:14px!important}.fcchips button[aria-pressed=true]{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)!important}
+.fcs{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;perspective:1400px}
+.tilt{position:relative;container-type:inline-size;width:min(100%,680px,calc((100dvh - 350px)*1.5));min-width:min(100%,300px);aspect-ratio:3/2;animation:fcfl 5s ease-in-out infinite;transition:transform .2s;transform-style:preserve-3d}@keyframes fcfl{50%{translate:0 -9px}}
+.ghost{position:absolute;inset:0;border-radius:28px;background:linear-gradient(#fffffff0,#ffffffc8) padding-box,linear-gradient(135deg,var(--acc),var(--acc2)) border-box;border:3px solid transparent;opacity:.65;transition:.8s}.g1{transform:translateZ(-30px) translate(14px,12px) rotate(2.5deg)}.g2{transform:translateZ(-60px) translate(-12px,22px) rotate(-3deg);opacity:.4}
+.enter{position:absolute;inset:0}.enter.in{animation:fcin .8s cubic-bezier(.2,.8,.2,1) both}@keyframes fcin{from{opacity:0;transform:translateX(calc(var(--d,1)*70px)) rotateY(calc(var(--d,1)*-28deg)) scale(.9);filter:blur(8px)}}
+#fcard{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .85s cubic-bezier(.3,1.25,.4,1);cursor:pointer;outline-offset:6px;border-radius:28px}#fcard.fl{transform:rotateY(180deg)}#fcard.nt{transition:none}
+.face{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:28px;padding:clamp(18px,5cqw,40px);display:flex;flex-direction:column;justify-content:center;gap:clamp(8px,2cqw,16px);overflow:auto;box-shadow:0 40px 70px -36px var(--acc)}
+.fr{border:3px solid transparent;background:linear-gradient(145deg,#fff,#eef3ff) padding-box,linear-gradient(135deg,var(--acc),var(--acc2)) border-box}
+.fr:after{content:"";position:absolute;right:-12cqw;bottom:-14cqw;width:42cqw;height:42cqw;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));opacity:.16;pointer-events:none}
+.bk{transform:rotateY(180deg);color:#fff;background:radial-gradient(circle at 90% 0,color-mix(in srgb,var(--acc) 55%,#13294b) 0,transparent 55%),linear-gradient(150deg,#13294b,#1b3a6f)}
+.tag{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-size:clamp(11px,2.3cqw,15px);font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:#ffffffe0;color:var(--ink);padding:5px 12px;border-radius:99px;box-shadow:0 6px 14px -10px #13294b}.tag:before{content:"";width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2))}.bk .tag{background:#ffffff1f;color:#fff;box-shadow:none}
+.tt{font:800 clamp(26px,8cqw,58px)/1.04 'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.02em;color:var(--ink)}
+.in .tt .w>span{animation:flip .8s both;animation-delay:calc(var(--i)*22ms + .25s)}
+.hint{margin-top:auto;font-size:clamp(12px,2.4cqw,15px);color:var(--mut)}
+.df{font-size:clamp(15px,3.6cqw,25px);line-height:1.35;font-weight:600}
+.ex{font-size:clamp(13px,3cqw,20px);line-height:1.4;background:#ffffff17;border-left:5px solid var(--acc2);border-radius:0 14px 14px 0;padding:10px 14px}.ex b{display:block;font-size:.78em;letter-spacing:.08em;text-transform:uppercase;color:#bcd0ff;margin-bottom:2px}
+.fs{margin-top:auto;font-size:clamp(11px,2.2cqw,14px);color:#c4d2ee}
+.fcdots{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}.fcdots button{width:14px;height:14px;padding:0!important;border-radius:50%!important;background:var(--line)!important;border:0!important;box-shadow:none!important}.fcdots button.k{background:#0f8f6b!important}.fcdots button.r{background:#e8a020!important}.fcdots button.cur{transform:scale(1.5);outline:3px solid var(--acc)}
+.fcb{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.fcb .pri{background:linear-gradient(135deg,var(--acc),var(--acc2))!important;color:#fff!important;border:0!important}.fcb #fcr{border-color:#e8a020}.fcb #fck{border-color:#0f8f6b}
+.fcpg{width:100%;height:6px;background:var(--line);border-radius:9px;overflow:hidden}.fcpg i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .7s}
+.fcht{font-size:13px;color:var(--mut);text-align:center;min-height:1.4em}
+.cf{position:absolute;top:40%;left:50%;width:10px;height:10px;border-radius:3px;pointer-events:none;animation:cf 1.6s cubic-bezier(.1,.7,.3,1) both;z-index:5}@keyframes cf{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+@media(max-aspect-ratio:1/1){.tilt{aspect-ratio:4/5;width:min(100%,520px,calc((100dvh - 330px)*.8))}.tt{font-size:clamp(26px,10cqw,50px)}.df{font-size:clamp(15px,4.6cqw,24px)}.ex{font-size:clamp(13px,3.8cqw,19px)}}
+@media(max-width:520px){.fcb button{padding:8px 12px!important;font-size:14px!important}.fcht{display:none}}
+@media print{#fc,#fb{display:none!important}}
+.c{position:relative}.c,.face{overflow:hidden;scrollbar-width:none}.c::-webkit-scrollbar,.face::-webkit-scrollbar{display:none}
+.face{overflow-y:auto}
+@media print{.c{zoom:1!important}}
+nav button,#num{white-space:nowrap}#pg{min-width:20px}@media(max-width:520px){#fs{display:none}nav{gap:6px}nav button{padding:8px 12px}#num{font-size:13px}}
+</style></head><body>
+<canvas id="gl" aria-hidden="true"></canvas><main id="deck"></main>
+<div id="note"></div>
+<div id="fc" role="dialog" aria-modal="true" aria-labelledby="fct"><i></i><i></i><div class="fci">
+<div class="fch"><h2 id="fct">Flashcard</h2><span id="fcn"></span><button id="fcx" aria-label="Chiudi le flashcard">✕</button></div>
+<div class="fcchips" id="fcchips" role="group" aria-label="Filtra per argomento"></div>
+<div class="fcs"><div class="tilt" id="tilt"><div class="ghost g1"></div><div class="ghost g2"></div><div class="enter" id="enter"><div id="fcard" tabindex="0" role="button" aria-label="Gira la carta"><div class="face fr"></div><div class="face bk"></div></div></div></div></div>
+<div class="fcdots" id="fcdots"></div>
+<div class="fcb"><button id="fcp" aria-label="Carta precedente">‹</button><button id="fcr">↻ Da ripassare</button><button id="fcf" class="pri">Gira</button><button id="fck">✓ Lo so</button><button id="fcsh">⤮ Mischia</button><button id="fcnx" aria-label="Carta successiva">›</button></div>
+<div class="fcpg"><i></i></div><p class="fcht">Spazio: gira · ← →: cambia carta · R: da ripassare · K: lo so · Esc: chiudi</p>
+</div></div>
+
+<nav><button id="pv" aria-label="Indietro">‹</button><button id="nx" aria-label="Avanti">›</button><div id="pg"><i></i></div><span id="num"></span><button id="fb">▶ Flashcard</button><button id="nb">Note</button><button id="fs" aria-label="Schermo intero">⛶</button></nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+
+// [forma, palette, contenuto, note, fonte]
+const S=[
+['euro',0,`<h1>Il valore delle scelte</h1><p>Strumenti finanziari e cultura economica di base</p><div class="row"><b>Classe: 5EI</b><b>Nomi: Manno Samuele, Benedetta Rucco</b><b>Data: 16 dicembre 2026</b></div><p class="src">I.I.S.S. “E. Fermi”, Lecce. Educazione civica, a.s. 2026/2027</p>`,'Come usare il denaro in modo consapevole e difenderci da rischi e truffe.'],
+['list',3,`<h2>Il percorso</h2><div class="idx"><a href="#" data-g="2">Strumenti finanziari di base</a><a href="#" data-g="7">Cultura economica di base</a><a href="#" data-g="12">È una truffa?</a><a href="#" data-g="13">Crediti e uso dell’IA</a><a href="#" data-g="14">Fonti</a></div>`,'Vedremo prima gli strumenti, poi le scelte, infine un caso pratico.'],
+['card',0,`<h2>Conto e carte</h2><p>Il conto di base: canone gratuito o agevolato, per esigenze semplici.</p><div class="big">180.000</div><p>conti di base attivi, contro circa 7 milioni di potenziali aventi diritto.</p>`,'Il conto corrente serve per depositare e pagare. Alcune prepagate, le carte-conto, hanno un proprio IBAN. Il conto di base è un diritto, ma è ancora poco diffuso.','Banca d’Italia, dati 2025-2026'],
+['arrows',0,`<h2>Pagamenti digitali</h2><p>Bonifici quasi raddoppiati.</p><div class="bar">2018: 970 milioni<i style="--w:52%"></i></div><div class="bar">2025: oltre 1,8 miliardi<i style="--w:100%"></i></div><p>Attenzione: l’istantaneo è irrevocabile.</p>`,'Dal 9 ottobre 2025 i prestatori di pagamento devono offrire anche il bonifico istantaneo. I truffatori spingono la vittima a inviare lei stessa il denaro. Anche il “compra ora, paga dopo” è credito.','Banca d’Italia, 2026'],
+['bars',0,`<h2>Investire</h2><div class="grid"><div class="box"><b>Titoli di Stato</b></div><div class="box"><b>Obbligazioni</b></div><div class="box"><b>Azioni</b></div><div class="box"><b>Fondi ed ETF</b></div></div><p>Ognuno ha rischio, rendimento e orizzonte diversi. Regola chiave: diversificare.</p>`,'Diversificare non significa avere tanti strumenti, ma strumenti davvero diversi tra loro.','Consob, Investor Education'],
+['chain',0,`<h2>Cripto ed euro digitale</h2><div class="big">MiCA</div><p>Regole europee per le cripto-attività, pienamente applicabili da dicembre 2024.</p><div class="row"><b>Euro digitale: nuova fase dal 30 ottobre 2025</b></div>`,'In Italia vigilano Consob e Banca d’Italia. L’euro digitale sarà moneta di banca centrale e affiancherà le banconote.','Consiglio UE e Banca d’Italia, 2026; BCE, 2025'],
+['shield',0,`<h2>Chi ti tutela</h2><div class="grid"><div class="box"><b>Banca d’Italia</b>banche e pagamenti</div><div class="box"><b>Consob</b>investimenti</div><div class="box"><b>IVASS</b>assicurazioni</div><div class="box"><b>COVIP</b>fondi pensione</div></div><p>Controversie con la banca: ABF, ricorso 20 €, fino a 200.000 €.</p>`,'L’Arbitro Bancario Finanziario è un’alternativa al giudice. I 20 euro vengono rimborsati se il ricorso è accolto, anche solo in parte.','Banca d’Italia / ABF'],
+['quest',1,`<h2>Bisogni e scelte</h2><div class="grid"><div class="box"><b>Bisogni</b></div><div class="box"><b>Beni e servizi</b></div><div class="box"><b>Scarsità</b></div><div class="box"><b>Costo opportunità</b></div></div>`,'Ogni scelta economica parte da questi quattro concetti.'],
+['pie',1,`<h2>Il bilancio personale</h2><div class="big">Entrate − uscite = risparmio</div><div class="row"><b>Spese fisse</b><b>Spese variabili</b></div><p>Errore comune: sottostimare le spese.</p>`,'Si sceglie un periodo, si elencano entrate e uscite, si fissano le priorità. Si può usare un’app, un foglio elettronico o il metodo Kakebo.','Banca d’Italia, L’economia per tutti'],
+['bubble',1,`<h2>Finfluencer</h2><p>Consigliare investimenti sui social può essere consulenza: serve una licenza.</p><div class="row"><b>“Non è un consiglio” non basta</b><b>Non esiste un albo</b></div>`,'Promuovere un prodotto finanziario non è come promuovere scarpe: informazioni sbagliate possono costare care a chi segue.','ESMA, 8 gennaio 2026; Consob'],
+['game',1,`<h2>Le trappole digitali</h2><div class="big">8 su 10</div><p>giovani chiedono regole per i finfluencer.</p><div class="row"><b>Pubblicità occulta</b><b>Gamification</b><b>Bolle informative</b></div>`,'La gamification usa meccaniche da videogioco per spingere a ripetere le operazioni. Spesso è difficile distinguere informazione e pubblicità.','Consob, Quaderno FinTech n. 18, giugno 2026 (oltre 1.000 studenti universitari)'],
+['leaf',1,`<h2>Economia e sostenibilità</h2><div class="row"><b>Consumo responsabile</b><b>Finanza sostenibile</b><b>Criteri ESG</b></div>`,'Il nostro ultimo tema collega le scelte economiche alla sostenibilità.'],
+['warn',2,`<h2>È una truffa?</h2><p class="msg">“Sono un esperto Consob. Investi oggi: inviami denaro e documenti su WhatsApp.”</p><div class="row"><b>Arriva in chat</b><b>Finto ruolo Consob</b><b>Chiede soldi e dati</b></div><p>Verifica su “Occhio alle truffe!” e negli albi di Banca d’Italia.</p>`,'Il messaggio è inventato. Consob non promuove investimenti e non chiede denaro. Dal 2019 ha oscurato oltre 1.800 siti abusivi.','Consob, 2026'],
+['team',3,`<h2>Crediti e uso dell’IA</h2><div class="grid"><div class="box"><b>Coordinatore</b>Manno Samuele</div><div class="box"><b>Ricercatore</b>Benedetta Rucco</div><div class="box"><b>Grafico</b>Manno Samuele</div><div class="box"><b>Revisore</b>Benedetta Rucco</div></div><p>IA usata: ChatGPT con un plugin, dove abbiamo inserito i siti delle fonti per estrarre le informazioni che ci servivano. Le abbiamo poi rielaborate noi e ci siamo fatti correggere l’ortografia.</p>`,'Ognuno spiega il proprio ruolo e che cosa ha controllato.'],
+['book',3,`<h2>Sitografia</h2><p>Banca d’Italia, guide e L’economia per tutti: bancaditalia.it<br>Consob, Investor Education, Occhio alle truffe!, Quaderno FinTech n. 18: consob.it<br>ESMA, scheda sui finfluencer: esma.europa.eu<br>BCE, euro digitale: ecb.europa.eu<br>COVIP: covip.it<br>ABF: arbitrobancariofinanziario.it</p><div class="row"><b>Consultati l’11 dicembre 2026</b><button class="fcgo">▶ Apri le flashcard</button></div>`,'Grazie. Ora proviamo insieme le flashcard.']];
+const PAL=[['#2456e6','#12a594'],['#0f8f6b','#e3a72f'],['#e8a020','#d9483b'],['#13294b','#4a7bf0']];
+const BG=['#e9f0ff','#fff2e0','#e3f3ff','#e4f8ef','#efecff','#fff4d9','#e7eeff','#fdecf3','#ffe9ed','#f0eaff','#e3f6f4','#eaf7e1','#ffece6','#e9eefb','#f6f0e4'];
+const SH=['50%','30% 70% 60% 40%/50% 40% 60% 50%','18%','62% 38% 46% 54%/60% 44% 56% 40%','50% 50% 12% 50%'];
+const $=s=>document.querySelector(s);
+document.body.insertAdjacentHTML('afterbegin','<div class="stage"></div>');
+S.forEach((s,i)=>{const e=document.createElement('section');e.className='slide'+(i%2?' r':'');e.innerHTML=`<div class="c">${s[2]}${s[4]?`<p class="src">${s[4]}</p>`:''}</div><img class="pr" alt="">`;$('#deck').append(e)});
+let cur=0,move=()=>{},pick=()=>{};
+function go(n){cur=Math.max(0,Math.min(S.length-1,n));document.querySelectorAll('.slide').forEach((e,i)=>{e.classList.toggle('on',i==cur);e.inert=i!=cur});$('#pg i').style.width=(cur+1)/S.length*100+'%';$('#num').textContent=cur+1+' / '+S.length;$('#note').textContent=S[cur][3];
+document.body.style.setProperty('--bgc',BG[cur]);document.body.classList.toggle('flip',cur%2==1);const st=$('.stage').style;st.borderRadius=SH[cur%5];st.rotate=cur*90+'deg';pick()}
+try{
+const T3=THREE,V=T3.Vector3,G=()=>new T3.Group;
+const R=new T3.WebGLRenderer({canvas:$('#gl'),antialias:true,alpha:true});
+const sc=new T3.Scene,cam=new T3.PerspectiveCamera(35,1,1,100);cam.position.set(0,2,22);cam.lookAt(0,0,0);
+const d1=new T3.DirectionalLight(0xffffff,.65),d2=new T3.DirectionalLight(0x9fc0ff,.35);d1.position.set(6,9,10);d2.position.set(-8,2,4);sc.add(d1,d2,new T3.HemisphereLight(0xffffff,0x7788aa,.7));
+const P=(g,c,x=0,y=0,z=0,m=.15,r=.35)=>{const o=new T3.Mesh(g,c.isMaterial?c:new T3.MeshStandardMaterial({color:c,metalness:m,roughness:r,side:2}));o.position.set(x,y,z);return o};
+const at=(o,x,y,z=0,rz)=>{o.position.set(x,y,z);if(rz!==undefined)o.rotation.z=rz;return o};
+const box=(w,h,d)=>new T3.BoxGeometry(w,h,d),cyl=(r,h,t=r)=>new T3.CylinderGeometry(t,r,h,48),sph=r=>new T3.SphereGeometry(r,40,28),tor=(r,t,a=6.2832)=>new T3.TorusGeometry(r,t,16,80,a),cone=(r,h)=>new T3.ConeGeometry(r,h,40);
+const ext=(s,d,b=.12)=>{const g=new T3.ExtrudeGeometry(s,{depth:d,bevelSize:b,bevelThickness:b,bevelSegments:4,curveSegments:24});g.translate(0,0,-d/2);return g};
+const poly=a=>new T3.Shape(a.map(p=>new T3.Vector2(...p)));
+const rr=(w,h,r)=>{const s=new T3.Shape,x=w/2,y=h/2;s.moveTo(r-x,-y);s.lineTo(x-r,-y);s.quadraticCurveTo(x,-y,x,r-y);s.lineTo(x,y-r);s.quadraticCurveTo(x,y,x-r,y);s.lineTo(r-x,y);s.quadraticCurveTo(-x,y,-x,y-r);s.lineTo(-x,r-y);s.quadraticCurveTo(-x,-y,r-x,-y);return s};
+const txt=(w,h,L,col='#fff')=>{const c=document.createElement('canvas');c.width=w*100;c.height=h*100;const g=c.getContext('2d');g.fillStyle=col;g.textAlign='center';g.textBaseline='middle';L.forEach(([t,z,y])=>{g.font=`800 ${z*100}px Arial,sans-serif`;g.fillText(t,c.width/2,y*c.height)});return new T3.Mesh(new T3.PlaneGeometry(w,h),new T3.MeshBasicMaterial({map:new T3.CanvasTexture(c),transparent:true}))};
+const coin=(r,sym='€',c='#f2b630')=>{const g=G(),b=P(cyl(r,r*.3),c,0,0,0,.55,.3);b.rotation.x=1.5708;g.add(b,P(tor(r*.92,r*.09),'#ffd66b',0,0,r*.15,.55,.25),at(txt(r*1.7,r*1.7,[[sym,r*1.15,.54]],'#6e4a00'),0,0,r*.17));return g};
+const grp=(...a)=>{const g=G();g.add(...a);return g};
+const MODELS=[
+()=>{const p=[coin(3.1),...[[-4.2,2.6,1],[4.2,2.2,.8],[-3.8,-2.6,.75],[3.9,-2.4,1.1],[0,4.4,.6]].map(([x,y,r])=>at(coin(r),x,y,-1))];return[p,t=>p.slice(1).forEach((c,i)=>c.rotation.y=t/700+i)]},
+()=>[['#2456e6','#0f8f6b','#d9483b','#13294b','#e8a020'].map((c,i)=>{const m=P(ext(rr(6.6-i*.6,1.1,.3),1.6),c,(i-2)*.55,3-i*1.55);m.add(at(txt(1,1,[[i+1,.8,.54]]),0,0,.95));return m})],
+()=>{const card=grp(P(ext(rr(8,5,.45),.22,.06),'#2456e6',0,0,0,.35,.3),P(ext(rr(1.4,1.05,.2),.08,.03),'#e8c466',-2.6,.5,.2,.7),at(txt(7.6,4.6,[['CONTO E CARTE',.45,.13],['IT•• •••• •••• ••••',.6,.73],['IBAN',.3,.88]]),0,0,.19));[1,2,3].forEach(i=>card.add(at(P(tor(.25*i,.06,1.6),'#ffffff'),2.3,.5,.25,-.8)));return[[at(P(ext(rr(8,5,.45),.22,.06),'#12a594'),.9,1.1,-1.3,.2),card,at(coin(1),3.6,-3,1),at(coin(.7),-4.2,3.1)]]},
+()=>{const ph=grp(P(ext(rr(3.9,7.6,.55),.35),'#13294b',0,0,0,.4),P(new T3.PlaneGeometry(3.4,6.8),new T3.MeshBasicMaterial({color:0xffffff}),0,0,.31),at(txt(3.4,6.8,[['Bonifico',.55,.5],['istantaneo',.55,.6],['irrevocabile',.36,.74]],'#13294b'),0,0,.32),P(tor(.9,.16),'#12a594',0,1.7,.4),at(txt(1.4,1.4,[['✓',1.1,.55]],'#12a594'),0,1.7,.4));const b=[0,1,2,3].map(()=>grp(P(box(2,1.1,.1),'#2fbf87'),at(txt(1.8,1,[['€',.8,.54]]),0,0,.07)));return[[ph,...b],t=>b.forEach((o,i)=>{const a=t/1400+i*1.57;o.position.set(Math.cos(a)*4,(i-1.5)*1.7,Math.sin(a)*2.6)})]},
+()=>{const p=[1.4,2.4,3.2,4.6,6].map((h,i)=>P(ext(rr(1.1,h,.15),1.1,.1),['#9db8ff','#6f95f5','#2456e6','#1a86c4','#12a594'][i],i*1.6-3.2,h/2-3.5));const c=new T3.CatmullRomCurve3([[-4,-1.2],[-1.6,.2],[0,.5],[2,2.6],[3.7,3.9]].map(([x,y])=>new V(x,y,1.4)));return[[...p,P(new T3.TubeGeometry(c,60,.16,12),'#e8a020'),at(P(cone(.5,1),'#e8a020'),4,4.2,1.4,-.9),P(box(9,.3,2.4),'#13294b',0,-3.75)]]},
+()=>{const k=at(coin(2.4,'₿','#f7931a'),0,1.7),q=[-3.2,0,3.2].map((x,i)=>{const m=P(box(1.8,1.8,1.8),['#2456e6','#7b5cf0','#12a594'][i],x,-2.4);m.add(new T3.LineSegments(new T3.EdgesGeometry(box(1.84,1.84,1.84)),new T3.LineBasicMaterial({color:0xffffff})));return m});return[[k,...q,...[-1.6,1.6].map(x=>at(P(cyl(.2,1.4),'#13294b'),x,-2.4,0,1.5708))],t=>k.rotation.y=Math.sin(t/800)*.9]},
+()=>{const sh=w=>{const h=new T3.Shape,b=(...a)=>h.bezierCurveTo(...a.map(v=>v*w));h.moveTo(0,3.8*w);b(1.6,3,2.6,2.9,3.3,2.9);b(3.3,-.6,2,-2.7,0,-3.9);b(-2,-2.7,-3.3,-.6,-3.3,2.9);b(-2.6,2.9,-1.6,3,0,3.8);return h};return[[P(ext(sh(1),.7),'#13294b',0,0,0,.5),P(ext(sh(.82),.3),'#2456e6',0,0,.55),P(ext(poly([[-1.8,0],[-1.1,.7],[-.4,0],[1.5,1.9],[2.2,1.2],[-.4,-1.4]]),.35,.08),'#ffffff',0,0,1.05),at(coin(.8),-4.3,1.6),at(coin(.8),4.3,-1.2)]]},
+()=>{const beam=grp(P(box(8,.3,.3),'#e8a020',0,0,0,.6));[-3.8,3.8].forEach(x=>beam.add(P(cyl(.06,2.6),'#5a6b88',x,-1.3),P(cyl(1.6,.22),'#13294b',x,-2.7,0,.5)));beam.add(at(coin(1),3.8,-1.6),P(box(.9,.9,.9),'#2456e6',-4.3,-2.1),P(box(.9,.9,.9),'#12a594',-3.3,-2.1),P(box(.9,.9,.9),'#d9483b',-3.8,-1.15));return[[P(cyl(.3,6.2),'#5a6b88',0,-.4,0,.6),P(cyl(2,.5),'#13294b',0,-3.7),at(beam,0,2.6),P(sph(.5),'#e8a020',0,2.9,0,.6)],t=>beam.rotation.z=Math.sin(t/900)*.12]},
+()=>{const k='#ff9fb2',bg=sph(2.9);bg.scale(1.2,1,1);const c=at(coin(.85),-.3,4.6);const p=[P(bg,k),at(P(cyl(1,.9),'#ff8aa1'),3.5,-.2,0,1.5708),P(box(1.6,.2,.4),'#7a2e44',-.3,2.88),at(P(tor(.5,.13,5),k),-3.8,.5),c];[-1,1].forEach(z=>{p.push(P(sph(.18),'#9c3b55',3.98,-.2,z*.35),P(sph(.26),'#13294b',2.6,1.1,z*1.62),at(P(cone(.7,1.3),'#ff8aa1'),1.6,2.8,z*1.3,-.2),P(cyl(.55,1.4),k,-1.8,-2.8,z*1.4),P(cyl(.55,1.4),k,1.8,-2.8,z*1.4))});return[p,t=>c.position.y=5.6-(t/1300%1)*2.8]},
+()=>{const d=new V(.949,.315,0),rim=P(tor(2.6,.22),'#ffffff',2.37,.79);rim.quaternion.setFromUnitVectors(new V(0,0,1),d);const h=[0,1,2].map(()=>{const s=new T3.Shape;s.moveTo(0,-.8);s.bezierCurveTo(-1.6,.2,-.9,1.4,0,.6);s.bezierCurveTo(.9,1.4,1.6,.2,0,-.8);return P(ext(s,.3,.08),'#ff4d6d')});return[[at(P(new T3.CylinderGeometry(2.6,.7,5,48,1,true),'#7b5cf0'),0,0,0,-1.25),rim,P(sph(.75),'#13294b',-2.37,-.79),at(P(box(.7,2.4,.7),'#13294b'),-.9,-1.8,0,-.2),...h],t=>h.forEach((o,i)=>o.position.set(3.4+i*.8,(t/2600+i/3)%1*8-3.5,.5))]},
+()=>{const m='#9aa6bd',S2=(g,x,y)=>P(g,m,x,y,0,.8,.25);const hk=grp(S2(cyl(.24,5),1.4,1.6),at(S2(tor(1.4,.24,3.1416),0,0),0,-.9,0,3.1416),S2(cyl(.24,1.3),-1.4,-.3),S2(cone(.5,1.1),-1.4,.8),S2(tor(.4,.14),1.4,4.4),P(cyl(.04,3),'#13294b',1.4,6.2),at(coin(1.3),-.2,-2.3,.5));return[[hk,at(coin(.7),-4,2),at(coin(.55),4,-1),at(coin(.5),3.6,2.8)],t=>hk.rotation.z=Math.sin(t/800)*.16]},
+()=>{const p=[];[3,6,9].forEach((n,i)=>{for(let j=0;j<n;j++)p.push(P(cyl(1,.32),j%2?'#f2b630':'#ffd66b',i*2.4-2.4,j*.4-3.8,0,.55,.3))});const c=new T3.CatmullRomCurve3([[2.4,-.5],[2,1.2],[2.4,3]].map(([x,y])=>new V(x,y,0))),s=new T3.Shape;s.moveTo(0,0);s.quadraticCurveTo(1,1.4,2.6,0);s.quadraticCurveTo(1,-1.4,0,0);p.push(P(new T3.TubeGeometry(c,40,.16,10),'#2e8b57'),...[[2.1,1.2,2.7],[2.2,2,.3],[2.4,3,1.7]].map(([x,y,r])=>at(P(ext(s,.12,.05),'#35b56f'),x,y,0,r)));return[p]},
+()=>{const b=[[-4.2,2.4,'#25d366','€?'],[4.2,2.8,'#13294b','!!']].map(([x,y,c,t])=>{const m=P(ext(rr(2.4,1.5,.6),.25),c,x,y);m.add(at(txt(2,1.2,[[t,.8,.54]]),0,0,.3));return m});return[[P(ext(poly([[0,3.8],[4.2,-3.2],[-4.2,-3.2]]),.8,.35),'#d9483b'),P(ext(poly([[0,2.6],[3,-2.4],[-3,-2.4]]),.2,.1),'#ffc23d',0,0,.75),P(ext(rr(.75,2.3,.35),.3),'#13294b',0,0,1.1),P(sph(.46),'#13294b',0,-1.75,1.2),...b],t=>b.forEach((o,i)=>o.position.y=2.6+Math.sin(t/600+i*2)*.4)]},
+()=>{const p=['#2456e6','#12a594','#e8a020','#d9483b'].map((c,i)=>{const a=i*1.5708+.6;return at(grp(P(cone(1.15,2.8),c,0,-.6),P(sph(.75),c,0,1.35)),Math.cos(a)*3,-.6,Math.sin(a)*2)}),k=at(coin(.9),0,3);return[[...p,P(cyl(4.4,.4),'#13294b',0,-2.8),k],t=>k.rotation.y=t/600]},
+()=>[['#2456e6','#12a594','#e8a020','#d9483b'].map((c,i)=>{const m=grp(P(box(6,1.3,4),c),P(box(5.9,.95,4.04),'#fffaf0',.3),P(box(.5,1.32,4.08),c,-2.8));m.position.set(i%2*.5,i*1.4-2.8,0);m.rotation.y=[.3,-.35,.2,-.15][i];return m})]];
+const models=MODELS.map(f=>{const[parts,tick]=f(),g=G();parts.forEach((o,i)=>{o.userData={p:o.position.clone(),r:o.rotation.clone(),w:i/parts.length,f:new V().randomDirection?new V().randomDirection().multiplyScalar(11):new V(Math.random()-.5,Math.random()-.5,Math.random()-.5).normalize().multiplyScalar(11)};g.add(o)});g.userData={tick};return g});
+const clamp=v=>Math.max(0,Math.min(1,v));
+const pose=(g,k)=>g.children.forEach(o=>{const u=o.userData,x=clamp(k*1.5-u.w*.5)-1,e=1+2.7*x*x*x+1.7*x*x;o.position.copy(u.f).lerp(u.p,e);o.scale.setScalar(Math.max(.001,e));o.rotation.set(u.r.x+(1-e)*3,u.r.y+(1-e)*4,u.r.z)});
+R.setSize(700,700,false);document.querySelectorAll('.pr').forEach((im,i)=>{const g=models[i];pose(g,1);sc.add(g);R.render(sc,cam);im.src=R.domElement.toDataURL();sc.remove(g)});
+let on=null,old=null,T=0,To=0,mx=0,my=0;const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const place=g=>{const wide=cam.aspect>1,w=13.9*cam.aspect;g.userData.y=wide?0:3.2;g.position.set(wide?g.userData.side*w*.23:0,g.userData.y,0);g.scale.setScalar(wide?Math.min(.92,w/27):Math.min(.52,w/12.5))};
+const size=()=>{R.setPixelRatio(Math.min(devicePixelRatio,2));R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();on&&place(on)};
+addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+pick=()=>{const n=models[cur];if(n===on)return;if(old&&old!==n)sc.remove(old);old=on;on=n;T=To=performance.now();n.userData.side=cur%2?-1:1;pose(n,0);place(n);sc.add(n)};
+move=()=>{T=performance.now()-250};
+R.setAnimationLoop(t=>{if(on){pose(on,calm?1:clamp((t-T-250)/1300));if(!calm){on.userData.tick?.(t);on.rotation.set(my*.35,Math.sin(t/1700)*.45+mx*1.2,0);on.position.y=on.userData.y+Math.sin(t/900)*.18}}
+if(old){const k=1-(t-To)/600;if(k<=0){sc.remove(old);old=null}else pose(old,k)}R.render(sc,cam)});
+}catch(e){console.warn(e)}
+$('#pv').onclick=()=>go(cur-1);$('#nx').onclick=()=>go(cur+1);$('#nb').onclick=()=>document.body.classList.toggle('nosay');
+$('#fs').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.();
+document.querySelectorAll('[data-g]').forEach(a=>a.onclick=e=>{e.preventDefault();go(+a.dataset.g)});
+addEventListener('keydown',e=>{if(document.body.classList.contains('fcopen'))return;if(e.target.closest('button,a')&&(e.key==' '||e.key=='Enter'))return;if(['ArrowRight','PageDown',' '].includes(e.key))go(cur+1);if(['ArrowLeft','PageUp'].includes(e.key))go(cur-1);if(e.key=='n')$('#nb').click();if(e.key=='f')$('#fs').click()});
+let sx;addEventListener('touchstart',e=>sx=e.touches[0].clientX);addEventListener('touchend',e=>{if(document.body.classList.contains('fcopen'))return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)go(cur+(d<0?1:-1))});
+document.body.insertAdjacentHTML('afterbegin','<div class="au"><i></i><i></i><i></i></div>');document.body.insertAdjacentHTML('beforeend','<div class="wipe"></div>');
+const C=[...document.querySelectorAll('.slide .c')];
+const add=(i,h)=>{const s=C[i].querySelector('.src');s?s.insertAdjacentHTML('beforebegin',h):C[i].insertAdjacentHTML('beforeend',h)};
+const flow=(i,a)=>add(i,`<div class="flow">${a.map((x,k)=>`<span style="--i:${k}">${x}</span>`).join('')}</div>`);
+C[2].querySelectorAll('p')[1].textContent='conti di base attivi in Italia a fine 2025.';
+add(2,'<div class="bar">Attivi: 180.000<i style="--w:2.6%"></i></div><div class="bar">Aventi diritto: circa 7 milioni<i style="--w:100%"></i></div>');
+C[5].querySelector('.row').remove();add(5,'<div class="tl"><span><b>Giugno 2023</b>MiCA in vigore</span><span><b>Dicembre 2024</b>MiCA applicabile</span><span><b>30 ottobre 2025</b>Euro digitale: nuova fase</span></div>');
+C[6].querySelector('.grid+p').textContent='Controversie: Arbitro Bancario Finanziario, fino a 200.000 €.';
+flow(6,['Online, anche da soli','Rapido ed economico','20 € rimborsati se accolto']);
+flow(8,['Scegli il periodo','Elenca entrate e uscite','Stabilisci le priorità']);
+add(10,`<div class="ppl">${[...Array(10)].map((_,i)=>`<svg style="--i:${i}" viewBox="0 0 20 40"><circle cx="10" cy="7" r="6"/><rect x="2" y="15" width="16" height="24" rx="7"/></svg>`).join('')}</div>`);
+document.querySelectorAll('.slide h1,.slide h2,.msg').forEach(el=>{let i=0;const t=el.textContent;el.setAttribute('aria-label',t);el.innerHTML=t.split(' ').map(w=>`<span class="w" aria-hidden="true">${[...w].map(c=>`<span style="--i:${i++}">${c}</span>`).join('')}</span>`).join(' ')});
+C.forEach((c,i)=>i!=13&&add(i,`<p class="say">${S[i][3]}</p>`));
+C.forEach(c=>{[...c.children].forEach((e,i)=>e.style.setProperty('--k',i));const b=c.querySelector('.big');if(b&&/^\d/.test(b.textContent))b.dataset.t=b.textContent});
+const g0=go;go=n=>{g0(n);const[a,b]=PAL[S[cur][1]],r=document.body.style,m=cur==12?b:a;r.setProperty('--acc',m);r.setProperty('--blu',m);r.setProperty('--acc2',b);
+const w=$('.wipe');w.classList.remove('go');void w.offsetWidth;w.classList.add('go');
+const e=C[cur].querySelector('[data-t]');if(e){const x=e.dataset.t.match(/^[\d.]+/)[0],v=+x.replace(/\./g,''),s=performance.now();const f=now=>{const k=Math.max(0,Math.min(1,(now-s)/1600));e.textContent=Math.round(v*(1-(1-k)**3)).toLocaleString('it-IT')+e.dataset.t.slice(x.length);if(k<1)requestAnimationFrame(f)};f(s)}};
+addEventListener('pointermove',e=>{if(e.pointerType=='mouse')C[cur].style.transform=`perspective(1000px) rotateY(${(e.clientX/innerWidth-.5)*7}deg) rotateX(${(.5-e.clientY/innerHeight)*5}deg)`});
+addEventListener('click',e=>{if(!e.target.closest('button,a,b,.box,#note,#fc'))move()});
+// ===== FLASHCARD =====
+(()=>{
+const CAT=['Strumenti finanziari','Cultura economica','Truffe e tutela'];
+// c = categoria, q = fronte, a = definizione (max 30 parole), e = esempio, s = fonte
+const D=[
+{c:0,q:'Che cos’è il conto di base?',a:'Conto con poche operazioni e canone gratuito o agevolato, per chi ha esigenze semplici. Banche e Poste sono obbligate a offrirlo: è un diritto.',e:'A fine 2025 ne risultano attivi solo 180.000, contro circa 7 milioni di possibili aventi diritto.',s:'Banca d’Italia, 2026'},
+{c:0,q:'Bonifico istantaneo',a:'Bonifico che sposta il denaro in tempo reale. Una volta inviato non si può revocare, per questo i truffatori lo sfruttano.',e:'Dal 9 ottobre 2025 va offerto da tutti i prestatori di pagamento; nel 2025 ne sono stati fatti circa 298 milioni.',s:'Banca d’Italia, 2026'},
+{c:0,q:'Compra ora, paga dopo (BNPL)',a:'Pagamento a rate degli acquisti online: è una forma di credito. Il rischio è spendere troppo e d’impulso.',e:'Prendi una felpa a 90 € e la paghi in tre rate: stai usando un credito, non risparmiando.',s:'Banca d’Italia, 2026'},
+{c:0,q:'Che cos’è la diversificazione?',a:'Distribuire il risparmio su strumenti davvero diversi tra loro. Conta non quanti strumenti hai, ma quanto sono differenti.',e:'Cinque azioni dello stesso settore non diversificano: se il settore crolla, perdono valore tutte insieme.',s:'Consob, Investor Education'},
+{c:0,q:'MiCA',a:'Regolamento europeo che dà regole comuni alle cripto-attività, per proteggere i consumatori e l’integrità dei mercati.',e:'È in vigore da giugno 2023 e pienamente applicabile da dicembre 2024; in Italia vigilano Consob e Banca d’Italia.',s:'Consiglio UE e Banca d’Italia, 2026'},
+{c:0,q:'Euro digitale',a:'Forma digitale di moneta di banca centrale, pensata per affiancare le banconote e non per sostituirle.',e:'Il 30 ottobre 2025 l’Eurosistema è passato alla fase successiva del progetto, dopo la fase preparatoria.',s:'BCE, 2025'},
+{c:1,q:'Scarsità',a:'Le risorse, come tempo e denaro, sono limitate mentre i bisogni sono tanti: per questo siamo costretti a scegliere.',e:'Hai 20 € al mese da spendere: o il cinema o un abbonamento musicale, non entrambi.',s:'Concetto base di economia'},
+{c:1,q:'Che cos’è il costo opportunità?',a:'È ciò a cui rinunci quando fai una scelta: il valore della migliore alternativa che lasci da parte.',e:'Se passi il sabato a studiare, il costo opportunità è la gita con gli amici.',s:'Concetto base di economia'},
+{c:1,q:'Bilancio personale',a:'Elenco di entrate e uscite in un periodo di tempo. Si calcola così: entrate − uscite = risparmio.',e:'Con 120 € di paghetta e 90 € di spese, risparmi 30 € al mese.',s:'Banca d’Italia, L’economia per tutti'},
+{c:1,q:'Spese fisse e spese variabili',a:'Le fisse tornano uguali ogni periodo; le variabili cambiano da mese a mese. Errore comune: sottostimare le spese.',e:'L’abbonamento del telefono è fisso, la pizza del sabato sera è variabile.',s:'Banca d’Italia, L’economia per tutti'},
+{c:1,q:'Finfluencer',a:'Influencer che parlano di finanza sui social. Dire alle persone in cosa investire può essere consulenza, e serve una licenza.',e:'Scrivere «non è un consiglio» sotto un video non basta, se di fatto consigli di comprare.',s:'ESMA, 8 gennaio 2026'},
+{c:1,q:'Gamification delle app di trading',a:'Uso di meccaniche da videogioco per spingere a ripetere le operazioni, con continue spese e nessuna garanzia di guadagno.',e:'Premi, livelli e notifiche che ti invitano a fare «ancora un’operazione».',s:'Consob, Quaderno FinTech n. 18, 2026'},
+{c:2,q:'Chi vigila sul risparmio?',a:'Quattro autorità: Banca d’Italia (banche e pagamenti), Consob (investimenti), IVASS (assicurazioni) e COVIP (fondi pensione).',e:'Un investimento in azioni riguarda Consob; una polizza auto riguarda IVASS.',s:'Banca d’Italia, Consob, IVASS, COVIP'},
+{c:2,q:'Arbitro Bancario Finanziario (ABF)',a:'Alternativa al giudice per le controversie con banche e intermediari: si presenta online, costa 20 € (rimborsati se accolto) e arriva fino a 200.000 €.',e:'Se la banca ti addebita un costo che ritieni ingiusto, puoi ricorrere all’ABF anche da solo.',s:'Banca d’Italia / ABF'},
+{c:2,q:'Un «esperto Consob» ti scrive su WhatsApp: è una truffa?',a:'Sì. Consob non promuove investimenti e non chiede denaro o dati personali. Verifica su «Occhio alle truffe!» e negli albi della Banca d’Italia.',e:'Dal 2019 Consob ha oscurato oltre 1.800 siti di abusivismo finanziario.',s:'Consob, 2026'}
+];
+const fc=$('#fc'),tl=$('#tilt'),cd=$('#fcard'),en=$('#enter'),fr=cd.children[0],bk=cd.children[1];
+let deck=D.map((d,n)=>({...d,id:n})),list=[],i=0,flip=false,filt='all',st={},opener=null,done=false;
+const f=d=>filt=='all'||(filt=='r'?st[d.id]=='r':d.c==filt);
+const words=t=>{let n=0;return t.split(' ').map(w=>`<span class="w" aria-hidden="true">${[...w].map(c=>`<span style="--i:${n++}">${c}</span>`).join('')}</span>`).join(' ')};
+const isOpen=()=>fc.classList.contains('on');
+function chips(){const nr=deck.filter(d=>st[d.id]=='r').length;const L=[['all','Tutte',deck.length],...CAT.map((c,k)=>[k,c,deck.filter(d=>d.c==k).length]),['r','Da ripassare',nr]];
+$('#fcchips').innerHTML=L.map(([k,t,n])=>`<button data-f="${k}" aria-pressed="${filt==k}">${t} · ${n}</button>`).join('')}
+function dots(){$('#fcdots').innerHTML=list.map((d,k)=>`<button data-k="${k}" class="${st[d.id]||''} ${k==i?'cur':''}" aria-label="Carta ${k+1}" ${k==i?'aria-current="true"':''}></button>`).join('')}
+function stats(){const k=deck.filter(d=>st[d.id]=='k').length;$('.fcpg i').style.width=k/deck.length*100+'%';$('#fcn').textContent=list.length?`${i+1} / ${list.length} · sai ${k} su ${deck.length}`:'';
+if(k==deck.length&&!done){done=true;$('.fcht').textContent='Mazzo completato! Le sai tutte 🎉';burst()}else if(k<deck.length){done=false;$('.fcht').textContent='Spazio: gira · ← →: cambia carta · R: da ripassare · K: lo so · Esc: chiudi'}}
+function burst(){const cs=['#2456e6','#12a594','#e8a020','#d9483b','#0f8f6b'];for(let n=0;n<36;n++){const s=document.createElement('i');s.className='cf';s.style.cssText=`background:${cs[n%5]};--x:${(Math.random()-.5)*620}px;--y:${(Math.random()-.3)*520}px;--r:${Math.random()*720}deg`;tl.append(s);setTimeout(()=>s.remove(),1700)}}
+function render(dir=1){
+list=deck.filter(f);if(i>=list.length)i=Math.max(0,list.length-1);
+chips();dots();stats();
+const d=list[i];
+cd.classList.add('nt');cd.classList.remove('fl');flip=false;void cd.offsetWidth;
+if(!d){fr.innerHTML='<span class="tag">Nessuna carta</span><p class="tt">Qui non c’è ancora nulla.</p><p class="hint">Segna una carta con “Da ripassare” per ritrovarla qui.</p>';bk.innerHTML='';['#fcr','#fck','#fcf'].forEach(s=>$(s).disabled=true)}
+else{['#fcr','#fck','#fcf'].forEach(s=>$(s).disabled=false);
+fc.style.setProperty('--acc',PAL[d.c][0]);fc.style.setProperty('--acc2',PAL[d.c][1]);
+fr.innerHTML=`<span class="tag">${CAT[d.c]}</span><h3 class="tt" aria-label="${d.q}">${words(d.q)}</h3><p class="hint">Tocca la carta per girarla ↻</p>`;
+bk.innerHTML=`<span class="tag">Definizione</span><p class="df">${d.a}</p><div class="ex"><b>Esempio</b>${d.e}</div><p class="fs">Fonte: ${d.s}</p>`}
+cd.setAttribute('aria-pressed','false');
+en.style.setProperty('--d',dir||1);en.classList.remove('in');void en.offsetWidth;en.classList.add('in');
+requestAnimationFrame(()=>cd.classList.remove('nt'));
+$('#fcp').disabled=list.length<2;$('#fcnx').disabled=list.length<2}
+function turn(){if(!list.length)return;flip=!flip;cd.classList.toggle('fl',flip);cd.setAttribute('aria-pressed',flip)}
+function step(n){if(!list.length)return;i=(i+n+list.length)%list.length;render(n)}
+function mark(v){const d=list[i];if(!d)return;st[d.id]=st[d.id]==v?undefined:v;if(filt=='r'&&st[d.id]!='r'){render(1);return}
+chips();dots();stats();if(list.length>1)setTimeout(()=>step(1),350)}
+function open(){opener=document.activeElement;fc.classList.add('on');document.body.classList.add('fcopen');['#deck','nav','#note'].forEach(s=>$(s).inert=true);render(1);cd.focus({preventScroll:true})}
+function close(){fc.classList.remove('on');document.body.classList.remove('fcopen');['#deck','nav','#note'].forEach(s=>$(s).inert=false);opener&&opener.focus&&opener.focus()}
+$('#fb').onclick=open;document.querySelectorAll('.fcgo').forEach(b=>b.onclick=open);
+$('#fcx').onclick=close;cd.onclick=turn;$('#fcf').onclick=turn;$('#fcp').onclick=()=>step(-1);$('#fcnx').onclick=()=>step(1);$('#fcr').onclick=()=>mark('r');$('#fck').onclick=()=>mark('k');
+$('#fcsh').onclick=()=>{for(let a=deck.length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[deck[a],deck[b]]=[deck[b],deck[a]]}i=0;render(1)};
+$('#fcchips').onclick=e=>{const b=e.target.closest('[data-f]');if(!b)return;filt=b.dataset.f=='all'||b.dataset.f=='r'?b.dataset.f:+b.dataset.f;i=0;render(1)};
+$('#fcdots').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=+b.dataset.k;const dir=k>=i?1:-1;i=k;render(dir)};
+addEventListener('keydown',e=>{if(!isOpen())return;const k=e.key,onBtn=e.target.closest('button');
+if(k=='Escape'){close();return}
+if(k=='ArrowRight')step(1);else if(k=='ArrowLeft')step(-1);
+else if((k==' '||k=='Enter')&&!onBtn){e.preventDefault();turn()}
+else if(k=='r'||k=='R')mark('r');else if(k=='k'||k=='K')mark('k');else if(k=='s'||k=='S')$('#fcsh').click()});
+let tx;fc.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});fc.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>60)step(d<0?1:-1)});
+fc.addEventListener('pointermove',e=>{if(e.pointerType!='mouse')return;tl.style.transform=`rotateY(${(e.clientX/innerWidth-.5)*8}deg) rotateX(${(.5-e.clientY/innerHeight)*6}deg)`});
+})();
+
+const fit=()=>{const c=C[cur];if(!c)return;c.style.zoom=1;const l=c.lastElementChild,need=l.offsetTop+l.offsetHeight,avail=c.clientHeight;c.style.zoom=need>avail+1?Math.max(.5,avail/need*.97).toFixed(3):1};
+const g1=go;go=n=>{g1(n);fit()};
+addEventListener('resize',fit);$('#nb').addEventListener('click',()=>setTimeout(fit,0));document.fonts&&document.fonts.ready.then(fit);
+go(0);
+</script></body></html>
